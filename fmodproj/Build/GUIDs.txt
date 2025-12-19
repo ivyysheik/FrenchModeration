@@ -1,0 +1,21 @@
+{fec5adcc-7742-42d8-ae82-fa3f26f5ed10} bank:/Ambience
+{8dd342fc-8787-4975-9354-6f4c24e1b005} bank:/Master
+{15ce6228-f6fc-0537-151d-e5b2d512b69d} bank:/Master.strings
+{04de5427-b414-4e5c-9754-5b395770f317} bus:/
+{688885f9-b1fe-416b-bc73-ba732e9c96f2} bus:/Reverb
+{98af72f4-eb7c-4dcf-be38-c05cb73fde94} event:/3d Example
+{81b6c6c5-f824-4c82-b83e-9b74c7cb9048} event:/Car horn
+{9c15da3b-7613-4cc7-afac-77e03a98c439} event:/CarSound
+{7c18fb24-3ea2-443d-84c6-a802aa464989} event:/DesertAmbience
+{817588a0-28b0-40ff-a5a6-86e4260a9db9} event:/Fire
+{3a1a7ef7-d3df-4d81-848a-01030facc8b9} event:/Firepops
+{a9d946a2-62e9-4181-b0c4-7d987d6ee4fc} event:/New Event
+{7d1aa6f6-c66a-43aa-bd74-b59b0ad9653a} event:/OI!
+{c44055d1-f3fa-497f-b979-632a6dae956c} event:/footsteps
+{8970f23a-b6df-488b-acec-ed5080570f5d} event:/go
+{ed56f7d7-7504-4f3f-aeec-5e1a2d4314dd} event:/jump
+{fae9a1b4-629a-45d6-ba41-48f07bef49c8} event:/wait
+{e5979767-a919-4a51-b241-a1519f28e09e} event:/waitLong
+{bf1dd607-38b1-46dd-8db9-b3ce6a78f68d} parameter:/Distance
+{335b2e3f-e29f-48d2-8e39-d2291a6631b2} parameter:/Pitch
+{16c9a30c-7b70-4b7c-9470-a0f1944f8784} parameter:/random

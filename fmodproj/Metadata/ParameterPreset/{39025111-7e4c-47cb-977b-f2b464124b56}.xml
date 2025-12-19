@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{39025111-7e4c-47cb-977b-f2b464124b56}">
+		<property name="name">
+			<value>Pitch</value>
+		</property>
+		<relationship name="folder">
+			<destination>{53de3159-9cea-4037-9e1f-3c121ce88995}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{335b2e3f-e29f-48d2-8e39-d2291a6631b2}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{335b2e3f-e29f-48d2-8e39-d2291a6631b2}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{1f44d4ea-597f-4567-8afb-dd231527f1ac}</destination>
+		</relationship>
+	</object>
+	<object class="SeekModulator" id="{1f44d4ea-597f-4567-8afb-dd231527f1ac}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+		<property name="speedAscending">
+			<value>1.2000000476837158</value>
+		</property>
+	</object>
+</objects>

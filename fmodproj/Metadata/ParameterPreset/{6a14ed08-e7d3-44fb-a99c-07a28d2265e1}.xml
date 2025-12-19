@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{6a14ed08-e7d3-44fb-a99c-07a28d2265e1}">
+		<property name="name">
+			<value>random</value>
+		</property>
+		<relationship name="folder">
+			<destination>{53de3159-9cea-4037-9e1f-3c121ce88995}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{16c9a30c-7b70-4b7c-9470-a0f1944f8784}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{16c9a30c-7b70-4b7c-9470-a0f1944f8784}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<relationship name="automators">
+			<destination>{e70b60b3-1222-4530-9d65-b621d6c6e357}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{e70b60b3-1222-4530-9d65-b621d6c6e357}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>cursorPosition</value>
+		</property>
+	</object>
+</objects>

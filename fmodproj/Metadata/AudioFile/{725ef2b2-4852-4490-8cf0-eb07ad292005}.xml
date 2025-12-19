@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{725ef2b2-4852-4490-8cf0-eb07ad292005}">
+		<property name="assetPath">
+			<value>329606__inspectorj__footsteps-muddy-c - Trimmed.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.34999999999999998</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{f3180b6d-4ee1-413b-ab08-2932733be5b3}</destination>
+		</relationship>
+	</object>
+</objects>

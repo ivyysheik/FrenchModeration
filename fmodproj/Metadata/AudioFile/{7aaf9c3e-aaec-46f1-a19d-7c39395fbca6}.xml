@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{7aaf9c3e-aaec-46f1-a19d-7c39395fbca6}">
+		<property name="assetPath">
+			<value>firepops.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>72.929818594104304</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{f3180b6d-4ee1-413b-ab08-2932733be5b3}</destination>
+		</relationship>
+	</object>
+</objects>
