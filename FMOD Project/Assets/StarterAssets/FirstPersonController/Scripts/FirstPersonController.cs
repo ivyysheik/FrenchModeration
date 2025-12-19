@@ -2,6 +2,7 @@
 using UnityEngine;
 using System.Runtime.CompilerServices;
 using Unity.VisualScripting;
+using System.Collections;
 
 
 #if ENABLE_INPUT_SYSTEM
@@ -17,6 +18,8 @@ namespace StarterAssets
 #endif
 	public class FirstPersonController : MonoBehaviour
 	{
+
+		public GameObject wait;
 		[Header("Player")]
 		[Tooltip("Move speed of the character in m/s")]
 		public float MoveSpeed = 4.0f;
@@ -118,25 +121,82 @@ namespace StarterAssets
 			_jumpTimeoutDelta = JumpTimeout;
 			_fallTimeoutDelta = FallTimeout;
 
-			
+		//!!! calling fmod events on start 	
 
             playerJump = RuntimeManager.CreateInstance("event:/jump");
 			playerWalk = RuntimeManager.CreateInstance("event:/footsteps");
-			
+			waitButton = RuntimeManager.CreateInstance("event:/wait");
+			waitButtonLong = RuntimeManager.CreateInstance("event:/waitLong");
+			trafficLightGo = RuntimeManager.CreateInstance("event:/go");
+			lt = lightlt.GetComponent<Light>();
+
+
         }
+        public int buttonPressCounter; 
         public bool haveIstopped = false;
 		public bool isWalking = false;
+		public bool inLampTrigger;
+		public bool isTimerOn;
+		Light lt;
+		public GameObject lightlt;
         private FMOD.Studio.EventInstance playerJump;
         private FMOD.Studio.EventInstance playerWalk;
+		private FMOD.Studio.EventInstance waitButton;
+		private FMOD.Studio.EventInstance waitButtonLong;
+		private FMOD.Studio.EventInstance trafficLightGo;
 
         private void Update()
 		{
 			JumpAndGravity();
 			GroundedCheck();
 			Move();
-		}
 
-		private void LateUpdate()
+
+			/////lamppost trigger check, starting coroutine and press counter
+            if (inLampTrigger && Input.GetKeyDown(KeyCode.E))
+            {
+
+
+
+				if (buttonPressCounter <= 5)
+				{
+                    RuntimeManager.PlayOneShotAttached("event:/wait", gameObject);
+
+                    buttonPressCounter += 1;
+                }
+
+				if (!isTimerOn)
+				{
+                    StartCoroutine(timeUntilGo());
+                    isTimerOn = true;
+                }
+
+
+
+				else
+				{
+					RuntimeManager.PlayOneShotAttached("event:/waitLong", gameObject);
+					buttonPressCounter = 0; 
+				}
+              
+            }
+
+        }
+
+
+        IEnumerator timeUntilGo()
+        {
+            Debug.Log("Enum Started");
+            yield return new WaitForSeconds(7);
+            RuntimeManager.PlayOneShotAttached("event:/go", gameObject);
+			lt.color = Color.green;
+			yield return new WaitForSeconds(3);
+			lt.color = Color.red;
+			isTimerOn = false;
+
+        }
+
+        private void LateUpdate()
 		{
 			CameraRotation();
 		}
@@ -362,5 +422,27 @@ namespace StarterAssets
 			// when selected, draw a gizmo in the position of, and matching radius of, the grounded collider
 			Gizmos.DrawSphere(new Vector3(transform.position.x, transform.position.y - GroundedOffset, transform.position.z), GroundedRadius);
 		}
-	}
+
+        private void OnTriggerEnter(Collider other)
+        {
+            if (other.tag == "lamppost")
+			{
+				wait.SetActive(true);
+                inLampTrigger = true;
+            }
+
+			
+        }
+
+        private void OnTriggerExit(Collider other)
+        {
+            if (other.tag == "lamppost")
+			{
+				wait.SetActive(false);
+				inLampTrigger = false;
+			}
+        }
+
+        
+    }
 }

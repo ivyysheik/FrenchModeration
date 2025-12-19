@@ -20,7 +20,31 @@ MonoBehaviour:
   - Name: Desktop
     Value: 830624
   Exists: 1
---- !u!114 &-8982942789663387664
+--- !u!114 &-7678713195138564883
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/CarSound/Pitch
+  m_EditorClassIdentifier: 
+  Name: Pitch
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 2235334150
+    data2: 2145277692
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-7106229333172434420
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -30,9 +54,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/Tester
+  m_Name: event:/CarSound
   m_EditorClassIdentifier: 
-  Path: event:/Tester
+  Path: event:/CarSound
   Guid:
     Data1: -1676289477
     Data2: 1288140307
@@ -44,10 +68,37 @@ MonoBehaviour:
   Is3D: 1
   IsOneShot: 0
   Parameters:
-  - {fileID: 338784001342899925}
+  - {fileID: -7678713195138564883}
   MinDistance: 1
   MaxDistance: 20
   Length: 2048
+--- !u!114 &-5602563668892594264
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/wait
+  m_EditorClassIdentifier: 
+  Path: event:/wait
+  Guid:
+    Data1: -85352012
+    Data2: 1171677850
+    Data3: -263700038
+    Data4: -934678661
+  Banks:
+  - {fileID: -3780505279391554277}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 156
 --- !u!114 &-5590077142419736224
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -90,10 +141,10 @@ MonoBehaviour:
   Path: ../../../../Documents/fmodproj/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 638999289665764168
+  lastModified: 639011438305494760
   FileSizes:
   - Name: Desktop
-    Value: 2643296
+    Value: 2735200
   Exists: 1
 --- !u!114 &-3765079858737782170
 MonoBehaviour:
@@ -122,6 +173,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 2048
+--- !u!114 &-3540619579972303157
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/waitLong
+  m_EditorClassIdentifier: 
+  Path: event:/waitLong
+  Guid:
+    Data1: -443050137
+    Data2: 1246865689
+    Data3: 1369522610
+    Data4: -1629476705
+  Banks:
+  - {fileID: -3780505279391554277}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 500
 --- !u!114 &-3469925151523217223
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -137,10 +215,10 @@ MonoBehaviour:
   Path: ../../../../Documents/fmodproj/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 638999289665764168
+  lastModified: 639011438305504761
   FileSizes:
   - Name: Desktop
-    Value: 1258
+    Value: 1500
   Exists: 1
 --- !u!114 &-3043473466433309068
 MonoBehaviour:
@@ -232,9 +310,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/Firepops
+  m_Name: event:/firepops
   m_EditorClassIdentifier: 
-  Path: event:/Firepops
+  Path: event:/firepops
   Guid:
     Data1: 974814967
     Data2: 1300354015
@@ -250,6 +328,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 72929
+--- !u!114 &-550267504696020202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/footsteps 2
+  m_EditorClassIdentifier: 
+  Path: event:/footsteps 2
+  Guid:
+    Data1: 1005424145
+    Data2: 1084333019
+    Data3: -442004583
+    Data4: -324427865
+  Banks:
+  - {fileID: -3780505279391554277}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 530
 --- !u!114 &-58955198692341808
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -260,9 +365,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/Fire
+  m_Name: event:/fire
   m_EditorClassIdentifier: 
-  Path: event:/Fire
+  Path: event:/fire
   Guid:
     Data1: -2123003744
     Data2: 1090463920
@@ -295,38 +400,56 @@ MonoBehaviour:
   - {fileID: -3780505279391554277}
   EditorEvents:
   - {fileID: 4940645435043626467}
-  - {fileID: -8982942789663387664}
   - {fileID: 6275156627793067931}
   - {fileID: 2034717917420468451}
   - {fileID: 8259139677432977731}
   - {fileID: 9111278833145504648}
   - {fileID: -58955198692341808}
   - {fileID: -2123326008912665118}
+  - {fileID: 1098329280259719037}
+  - {fileID: -3540619579972303157}
+  - {fileID: -5602563668892594264}
+  - {fileID: 40302432283882448}
+  - {fileID: 2269937297249077816}
+  - {fileID: -7106229333172434420}
+  - {fileID: -550267504696020202}
   EditorParameters: []
   MasterBanks:
   - {fileID: -3780505279391554277}
   StringsBanks:
   - {fileID: -3469925151523217223}
   cacheVersion: 131856
-  cacheTime: 638999289665764168
+  cacheTime: 639011438305504761
   SerializableEventsDict:
   - key: event:/DesertAmbience
     index: 0
-  - key: event:/Tester
-    index: 1
   - key: event:/New Event
+    index: 1
+  - key: event:/footsteps
     index: 2
-  - key: event:/Footsteps
-    index: 3
   - key: event:/jump
-    index: 4
+    index: 3
   - key: event:/3d Example
+    index: 4
+  - key: event:/fire
     index: 5
-  - key: event:/Fire
+  - key: event:/firepops
     index: 6
-  - key: event:/Firepops
+  - key: event:/go
     index: 7
---- !u!114 &338784001342899925
+  - key: event:/waitLong
+    index: 8
+  - key: event:/wait
+    index: 9
+  - key: event:/OI!
+    index: 10
+  - key: event:/Car horn
+    index: 11
+  - key: event:/CarSound
+    index: 12
+  - key: event:/footsteps 2
+    index: 13
+--- !u!114 &40302432283882448
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -335,21 +458,24 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
-  m_Name: parameter:/Tester/Teste
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/OI!
   m_EditorClassIdentifier: 
-  Name: Teste
-  StudioPath: 
-  Min: 0
-  Max: 1
-  Default: 0
-  ID:
-    data1: 2235334150
-    data2: 2145277692
-  Type: 0
-  IsGlobal: 0
-  Labels: []
-  Exists: 1
+  Path: event:/OI!
+  Guid:
+    Data1: 2098898678
+    Data2: 1135265386
+    Data3: -1682606915
+    Data4: 979753226
+  Banks:
+  - {fileID: -3780505279391554277}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 576
 --- !u!114 &378945690606438086
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -360,7 +486,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
-  m_Name: parameter:/Firepops/random
+  m_Name: parameter:/firepops/random
   m_EditorClassIdentifier: 
   Name: random
   StudioPath: 
@@ -394,6 +520,33 @@ MonoBehaviour:
   - Name: Desktop
     Value: 830624
   Exists: 1
+--- !u!114 &1098329280259719037
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/go
+  m_EditorClassIdentifier: 
+  Path: event:/go
+  Guid:
+    Data1: -1989086662
+    Data2: 1217115871
+    Data3: 1357769900
+    Data4: 1561286528
+  Banks:
+  - {fileID: -3780505279391554277}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1651
 --- !u!114 &1895333517802100586
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -424,9 +577,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/Footsteps
+  m_Name: event:/footsteps
   m_EditorClassIdentifier: 
-  Path: event:/Footsteps
+  Path: event:/footsteps
   Guid:
     Data1: -1002416687
     Data2: 1233122298
@@ -441,6 +594,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 2000
+--- !u!114 &2269937297249077816
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Car horn
+  m_EditorClassIdentifier: 
+  Path: event:/Car horn
+  Guid:
+    Data1: -2118727995
+    Data2: 1283651620
+    Data3: 1956331192
+    Data4: 1217448903
+  Banks:
+  - {fileID: -3780505279391554277}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1854
 --- !u!114 &4940645435043626467
 MonoBehaviour:
   m_ObjectHideFlags: 0
